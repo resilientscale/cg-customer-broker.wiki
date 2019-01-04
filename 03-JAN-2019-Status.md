@@ -22,7 +22,7 @@ Attendees: Abbey Kos,Bret Mogilefski
 * AI SG: Get Abbey’s github id and add her to repo.
 * AI SG: Get Bret access Concourse pipelines (github id)
 * AI Bret: We could get a cloud.gov account in a sandbox space.
-* AI: Bret will create an S3 bucket for video content.
+* AI Bret: will create an S3 bucket for video content.
 
 ## Notes
 Abbey's role - 6 months Digital writing editing for 13 years. GSAs IT category. A holistic approach to IT modernization. Gather various artifacts and developing a holistic guide. 
